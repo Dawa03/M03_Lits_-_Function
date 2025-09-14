@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "kernelspec": {
+      "name": "python",
+      "display_name": "Python (Pyodide)",
+      "language": "python"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "python",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.8"
+    }
+  },
+  "nbformat_minor": 5,
+  "nbformat": 4,
+  "cells": [
+    {
+      "id": "87710e25-07fb-4fb6-9a2a-f2b7e7d461ce",
+      "cell_type": "code",
+      "source": "#7.4 Make a list called things with these three strings as elements: \"mozzarella\", \"cinderella\", \"salmonella\".\nthings = [\"mozzarella\", \"cinderella\", \"salmonella\"]\nthings",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 1,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "['mozzarella', 'cinderella', 'salmonella']"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 1
+    },
+    {
+      "id": "b945cd49-5ace-48a2-8b86-f4e26c43e792",
+      "cell_type": "code",
+      "source": "#7.5 Capitalize the element in things that refers to a person and then print the list. Did it change the element in the list?\nthings[1] = things[1].capitalize()  # Capitalize \"cinderella\"\nprint(things)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "['mozzarella', 'Cinderella', 'salmonella']\n"
+        }
+      ],
+      "execution_count": 2
+    },
+    {
+      "id": "af831ac8-2838-4051-8d16-f7b4567c91e6",
+      "cell_type": "code",
+      "source": "#7.5 Yes, It did change.\n\n#7.6 Make the cheesy element of things all uppercase and then print the list.\nthings[0] = things[0].upper()  # \"mozzarella\" → \"MOZZARELLA\"\nprint(things)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "['MOZZARELLA', 'Cinderella', 'salmonella']\n"
+        }
+      ],
+      "execution_count": 3
+    },
+    {
+      "id": "b069f0f1-7585-450d-a3fa-1a684849d3ab",
+      "cell_type": "code",
+      "source": "#7.7 Delete the disease element from things, collect your Nobel Prize, and print the list.\ndel things[2]  # remove \"salmonella\"\nprint(things)",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "['MOZZARELLA', 'Cinderella']\n"
+        }
+      ],
+      "execution_count": 4
+    },
+    {
+      "id": "9dec05b9-5cbf-48fa-b9a3-415300be5280",
+      "cell_type": "code",
+      "source": "#9.1 Define a function called good() that returns the following list: ['Harry', 'Ron', 'Hermione'].\ndef good():\n    return ['Harry', 'Ron', 'Hermione']\n\ngood()",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "execution_count": 5,
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": "['Harry', 'Ron', 'Hermione']"
+          },
+          "metadata": {}
+        }
+      ],
+      "execution_count": 5
+    },
+    {
+      "id": "529a6363-3f14-4190-96c8-a9847145c001",
+      "cell_type": "code",
+      "source": "#9.2 Define a generator function called get_odds() that returns the odd numbers from range(10). Use a for loop to find and print the third value returned.\ndef get_odds():\n    odds = []\n    for num in range(10):\n        if num % 2 == 1:\n            odds.append(num)\n    return odds\n\ncount = 0\nfor odd in get_odds():\n    count += 1\n    if count == 3:\n        print(\"The third odd number is:\", odd)\n        break",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": "The third odd number is: 5\n"
+        }
+      ],
+      "execution_count": 7
+    },
+    {
+      "id": "bb6cd124-76a3-4c82-bd0f-8ba2e4501cd5",
+      "cell_type": "code",
+      "source": "",
+      "metadata": {
+        "trusted": true
+      },
+      "outputs": [],
+      "execution_count": null
+    }
+  ]
+}
